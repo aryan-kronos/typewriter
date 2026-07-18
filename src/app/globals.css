@@ -1,0 +1,323 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Cascadia Code', 'Roboto Mono', ui-monospace, monospace;
+}
+
+/* CSS Variables for theming */
+:root {
+  --bg: #323437;
+  --bg-secondary: #2c2e31;
+  --main: #e2b714;
+  --caret: #e2b714;
+  --sub: #646669;
+  --sub-alt: #2c2e31;
+  --text: #d1d0c5;
+  --text-dim: #646669;
+  --error: #ca4754;
+  --error-extra: #7e2a33;
+  --correct: #d1d0c5;
+  --font-size: 1.5rem;
+  --caret-width: 2.5px;
+}
+
+/* Theme: Serika Dark (default) */
+[data-theme="serika-dark"] {
+  --bg: #323437;
+  --bg-secondary: #2c2e31;
+  --main: #e2b714;
+  --caret: #e2b714;
+  --sub: #646669;
+  --sub-alt: #2c2e31;
+  --text: #d1d0c5;
+  --text-dim: #646669;
+  --error: #ca4754;
+  --error-extra: #7e2a33;
+  --correct: #d1d0c5;
+}
+
+/* Theme: Dracula */
+[data-theme="dracula"] {
+  --bg: #282a36;
+  --bg-secondary: #21222c;
+  --main: #bd93f9;
+  --caret: #f8f8f2;
+  --sub: #6272a4;
+  --sub-alt: #21222c;
+  --text: #f8f8f2;
+  --text-dim: #6272a4;
+  --error: #ff5555;
+  --error-extra: #ff79c6;
+  --correct: #f8f8f2;
+}
+
+/* Theme: Nord */
+[data-theme="nord"] {
+  --bg: #242933;
+  --bg-secondary: #2e3440;
+  --main: #88c0d0;
+  --caret: #88c0d0;
+  --sub: #616e88;
+  --sub-alt: #2e3440;
+  --text: #d8dee9;
+  --text-dim: #616e88;
+  --error: #bf616a;
+  --error-extra: #d08770;
+  --correct: #d8dee9;
+}
+
+/* Theme: Monokai */
+[data-theme="monokai"] {
+  --bg: #272822;
+  --bg-secondary: #1e1f1c;
+  --main: #a6e22e;
+  --caret: #f8f8f0;
+  --sub: #75715e;
+  --sub-alt: #1e1f1c;
+  --text: #f8f8f0;
+  --text-dim: #75715e;
+  --error: #f92672;
+  --error-extra: #fd971f;
+  --correct: #f8f8f0;
+}
+
+/* Theme: Tokyo Night */
+[data-theme="tokyo-night"] {
+  --bg: #1a1b26;
+  --bg-secondary: #16161e;
+  --main: #7aa2f7;
+  --caret: #c0caf5;
+  --sub: #565f89;
+  --sub-alt: #16161e;
+  --text: #c0caf5;
+  --text-dim: #565f89;
+  --error: #f7768e;
+  --error-extra: #ff9e64;
+  --correct: #c0caf5;
+}
+
+/* Theme: Catppuccin Mocha */
+[data-theme="catppuccin"] {
+  --bg: #1e1e2e;
+  --bg-secondary: #181825;
+  --main: #cba6f7;
+  --caret: #f5e0dc;
+  --sub: #6c7086;
+  --sub-alt: #181825;
+  --text: #cdd6f4;
+  --text-dim: #6c7086;
+  --error: #f38ba8;
+  --error-extra: #eba0ac;
+  --correct: #cdd6f4;
+}
+
+/* Theme: Gruvbox Dark */
+[data-theme="gruvbox"] {
+  --bg: #282828;
+  --bg-secondary: #1d2021;
+  --main: #fabd2f;
+  --caret: #ebdbb2;
+  --sub: #665c54;
+  --sub-alt: #1d2021;
+  --text: #ebdbb2;
+  --text-dim: #665c54;
+  --error: #fb4934;
+  --error-extra: #cc241d;
+  --correct: #ebdbb2;
+}
+
+/* Theme: Solarized Dark */
+[data-theme="solarized-dark"] {
+  --bg: #002b36;
+  --bg-secondary: #073642;
+  --main: #b58900;
+  --caret: #839496;
+  --sub: #586e75;
+  --sub-alt: #073642;
+  --text: #839496;
+  --text-dim: #586e75;
+  --error: #dc322f;
+  --error-extra: #cb4b16;
+  --correct: #839496;
+}
+
+/* Theme: One Dark */
+[data-theme="one-dark"] {
+  --bg: #282c34;
+  --bg-secondary: #21252b;
+  --main: #61afef;
+  --caret: #528bff;
+  --sub: #5c6370;
+  --sub-alt: #21252b;
+  --text: #abb2bf;
+  --text-dim: #5c6370;
+  --error: #e06c75;
+  --error-extra: #be5046;
+  --correct: #abb2bf;
+}
+
+/* Theme: Synthwave */
+[data-theme="synthwave"] {
+  --bg: #2b213a;
+  --bg-secondary: #241b31;
+  --main: #e2b714;
+  --caret: #ff7edb;
+  --sub: #6943ff;
+  --sub-alt: #241b31;
+  --text: #f0e8d6;
+  --text-dim: #6943ff;
+  --error: #fe4450;
+  --error-extra: #b381c5;
+  --correct: #f0e8d6;
+}
+
+/* Theme: Midnight */
+[data-theme="midnight"] {
+  --bg: #0b0e13;
+  --bg-secondary: #0f1318;
+  --main: #a8c7fa;
+  --caret: #a8c7fa;
+  --sub: #444b5a;
+  --sub-alt: #0f1318;
+  --text: #c4c7cd;
+  --text-dim: #444b5a;
+  --error: #e67c73;
+  --error-extra: #c5221f;
+  --correct: #c4c7cd;
+}
+
+/* Theme: Serika Light */
+[data-theme="serika-light"] {
+  --bg: #e1e1e3;
+  --bg-secondary: #d1d1d3;
+  --main: #e2b714;
+  --caret: #e2b714;
+  --sub: #aaaeb3;
+  --sub-alt: #d1d1d3;
+  --text: #323437;
+  --text-dim: #aaaeb3;
+  --error: #da3333;
+  --error-extra: #791717;
+  --correct: #323437;
+}
+
+/* Theme: Paper */
+[data-theme="paper"] {
+  --bg: #eeeeee;
+  --bg-secondary: #e0e0e0;
+  --main: #444444;
+  --caret: #444444;
+  --sub: #b2b2b2;
+  --sub-alt: #e0e0e0;
+  --text: #444444;
+  --text-dim: #b2b2b2;
+  --error: #d70000;
+  --error-extra: #870000;
+  --correct: #444444;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+/* Smooth caret animation */
+@keyframes caret-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.caret-blink {
+  animation: caret-blink 1s ease-in-out infinite;
+}
+
+.caret-no-blink {
+  animation: none;
+  opacity: 1;
+}
+
+/* Focus mode - fade out non-essential elements */
+.focus-mode .fade-on-focus {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.focus-mode .fade-on-focus:hover {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sub);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-dim);
+}
+
+/* Custom selection */
+::selection {
+  background: var(--main);
+  color: var(--bg);
+}
+
+/* Word container styling */
+.word-char {
+  transition: color 0.05s ease;
+}
+
+/* Result graph tooltip */
+.graph-tooltip {
+  background: var(--bg-secondary);
+  border: 1px solid var(--sub);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+/* Key heatmap colors */
+.heat-0 { background-color: rgba(226, 183, 20, 0.05); }
+.heat-1 { background-color: rgba(226, 183, 20, 0.15); }
+.heat-2 { background-color: rgba(226, 183, 20, 0.3); }
+.heat-3 { background-color: rgba(226, 183, 20, 0.5); }
+.heat-4 { background-color: rgba(226, 183, 20, 0.7); }
+.heat-5 { background-color: rgba(202, 71, 84, 0.3); }
+.heat-6 { background-color: rgba(202, 71, 84, 0.5); }
+.heat-7 { background-color: rgba(202, 71, 84, 0.7); }
+
+/* Command palette backdrop */
+.cmd-backdrop {
+  backdrop-filter: blur(4px);
+  background: rgba(0,0,0,0.5);
+}
+
+/* Typing area - prevent text selection */
+.typing-area {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Smooth line height for typing */
+.typing-line {
+  line-height: 1.6;
+}
